@@ -1,0 +1,134 @@
+{
+  "profile": {
+    "name": "SAJIT",
+    "username": "sazzitt",
+    "location": "Mumbai, India",
+    "role": "AI & ML Engineering Student | Full-Stack Developer"
+  },
+  "about": [
+    {
+      "hash": "a1f4c09",
+      "branch": "main",
+      "message": "feat(ai): Building AI-powered applications."
+    },
+    {
+      "hash": "b7e2d18",
+      "branch": "ml-lab",
+      "message": "exp(llm): Exploring machine learning and LLM pipelines."
+    },
+    {
+      "hash": "c3a9e42",
+      "branch": "web",
+      "message": "feat(web): Building full-stack web applications."
+    },
+    {
+      "hash": "d8f0b31",
+      "branch": "3d-web",
+      "message": "chore(focus): Interested in AI engineering and 3D web experiences."
+    }
+  ],
+  "techStack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Three.js", "slug": "threedotjs" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Express", "slug": "express" },
+    { "name": "Prisma", "slug": "prisma" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "repo": "BriefReady",
+      "url": "https://github.com/sazzitt/BriefReady",
+      "description": "AI-powered platform that transforms unstructured client requests into structured project briefs with requirement classification, deliverables checklists, and clarification questions.",
+      "language": "Python"
+    },
+    {
+      "repo": "Clipsly",
+      "url": "https://github.com/sazzitt/Clipsly",
+      "description": "Clipsly is an AI tool that turns long-form videos into ready-to-share short clips by automatically detecting key highlights, adding captions, and reframing for social media.",
+      "language": "Python"
+    },
+    {
+      "repo": "SkillMate",
+      "url": "https://github.com/sazzitt/SkillMate",
+      "description": "A cross-college student platform to discover nearby peers, exchange skills, offer services, and collaborate",
+      "language": "TypeScript"
+    },
+    {
+      "repo": "WORLDBREAKER-",
+      "url": "https://github.com/sazzitt/WORLDBREAKER-",
+      "description": "WORLDBREAKER — An interactive 3D science platform featuring immersive planetary experiments and real-time physics simulations, built for the Amazon Developer Hackathon 2026 (Fire TV Track).",
+      "language": "TypeScript"
+    },
+    {
+      "repo": "PaisaPlot",
+      "url": "https://github.com/sazzitt/PaisaPlot",
+      "description": "An interactive personal finance simulator that helps users manage a ₹10,000 budget over 30 days, simulate spending decisions, track savings goals, forecast balances, and understand financial risk.",
+      "language": "TypeScript"
+    },
+    {
+      "repo": "Mira",
+      "url": "https://github.com/sazzitt/Mira",
+      "description": "Mira — an AI-powered personal roadmap and progress system that helps you turn your plans into actionable daily tasks, adapt to changes, and actually finish what you started.",
+      "language": "Python"
+    }
+  ],
+  "socials": [
+    {
+      "platform": "GitHub",
+      "slug": "github",
+      "label": "@sazzitt",
+      "url": "https://github.com/sazzitt"
+    },
+    {
+      "platform": "LinkedIn",
+      "slug": "linkedin",
+      "label": "Configure in profile/config.json",
+      "url": null
+    },
+    {
+      "platform": "Instagram",
+      "slug": "instagram",
+      "label": "Configure in profile/config.json",
+      "url": null
+    },
+    {
+      "platform": "Email",
+      "slug": "gmail",
+      "label": "Configure in profile/config.json",
+      "url": null
+    }
+  ],
+  "theme": {
+    "light": {
+      "background": "#FBF3EC",
+      "surface": "#F3E6DA",
+      "surfaceAlt": "#EAD7C5",
+      "border": "#D9C0AA",
+      "text": "#1E0B0C",
+      "muted": "#6E4A4B",
+      "accent": "#E1141A",
+      "accentSoft": "#F48D8F",
+      "levels": ["#EAD7C5", "#F7B5B7", "#EE6B6E", "#E1141A", "#8F0B0F"]
+    },
+    "dark": {
+      "background": "#140A0B",
+      "surface": "#1F1112",
+      "surfaceAlt": "#2B181A",
+      "border": "#3E2326",
+      "text": "#FBF3EC",
+      "muted": "#B89D99",
+      "accent": "#FF5A5E",
+      "accentSoft": "#9E2A2D",
+      "levels": ["#261517", "#5A1B1D", "#9B2528", "#D9383C", "#FF5A5E"]
+    }
+  }
+}
