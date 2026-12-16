@@ -16,7 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CONFIG_PATH = path.join(__dirname, 'config.json');
 const DATA_PATH = path.join(__dirname, 'data', 'profile-data.json');
-const AVATAR_PATH = path.join(__dirname, 'data', 'avatar.png');
+const AVATAR_PATH = path.join(__dirname, 'avatar.png');
 const CARDS_DIR = path.join(__dirname, 'cards');
 
 export function projectSlug(repoName) {

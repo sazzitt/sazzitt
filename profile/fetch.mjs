@@ -7,7 +7,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const CONFIG_PATH = path.join(__dirname, 'config.json');
 const DATA_DIR = path.join(__dirname, 'data');
 const DATA_PATH = path.join(DATA_DIR, 'profile-data.json');
-const AVATAR_PATH = path.join(DATA_DIR, 'avatar.png');
+const AVATAR_PATH = path.join(__dirname, 'avatar.png');
 
 const GRAPHQL_QUERY = `
 query ($login: String!) {

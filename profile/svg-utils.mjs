@@ -204,38 +204,28 @@ export async function buildAvatarGrid(avatarPath, palette, startX, startY, cellS
   let matrix = null;
 
   const portraitSwatches = [
-    '#140A0B', // deep black
-    '#1E0B0C', // charcoal black
-    '#3A211B', // deep umber
-    '#5C3628', // dark brown
-    '#7D322D', // warm dark red-brown highlight
-    '#844E38', // warm brown
-    '#B07150', // medium skin
-    '#D49872', // warm skin
-    '#E9BA94', // light skin
-    '#F5DFCA', // warm cream
-    '#FBF3EC', // cream white
-    palette.accent // theme red highlight
+    '#140A0B', // deep black (outer bg & deepest hair)
+    '#241414', // charcoal black (hair & shirt)
+    '#3F2724', // dark brown-black
+    '#664034', // dark brown
+    '#9E6346', // shaded skin
+    '#BD7E5B', // medium skin
+    '#D89C76', // warm skin
+    '#ECB994', // light skin
+    '#F6D2B6', // bright skin highlight
+    '#FBF3EC', // cream-white circular background
+    '#9B1318', // deep red highlight
+    palette.accent, // bright red highlight (#E1141A / #FF5A5E)
+    '#F28C8E' // soft red pixel accent
   ].map((hex) => ({ hex, rgb: hexToRgb(hex) }));
 
   try {
     const exists = await fs.stat(avatarPath).then(() => true).catch(() => false);
     if (exists) {
-      const meta = await sharp(avatarPath).metadata();
-      const srcW = meta.width || 460;
-      const srcH = meta.height || 460;
-
-      // Tightly frame the person's head, hair, face, and upper hoodie in the 460x460 portrait
-      const cropSize = Math.round(Math.min(srcW, srcH) * 0.42);
-      const cropLeft = Math.max(0, Math.min(srcW - cropSize, Math.round(srcW * 0.36)));
-      const cropTop = Math.max(0, Math.min(srcH - cropSize, Math.round(srcH * 0.14)));
-
       const { data, info } = await sharp(avatarPath)
-        .extract({ left: cropLeft, top: cropTop, width: cropSize, height: cropSize })
-        .sharpen({ sigma: 0.8 })
-        .resize(40, 40, { kernel: sharp.kernel.lanczos3 })
-        .modulate({ brightness: 1.42, saturation: 1.15 })
-        .linear(1.28, -8)
+        .sharpen({ sigma: 0.6 })
+        .resize(40, 40, { fit: 'cover', kernel: sharp.kernel.lanczos3 })
+        .modulate({ saturation: 1.08 })
         .ensureAlpha()
         .raw()
         .toBuffer({ resolveWithObject: true });
@@ -244,18 +234,6 @@ export async function buildAvatarGrid(avatarPath, palette, startX, startY, cellS
       for (let y = 0; y < info.height; y += 1) {
         const row = [];
         for (let x = 0; x < info.width; x += 1) {
-          const dist = Math.hypot(x - 19.5, y - 19.5);
-          if (dist > 18.8) {
-            // Keep dark outer background
-            row.push('#140A0B');
-            continue;
-          }
-          if (dist >= 17.5) {
-            // Keep crisp circular white/cream border
-            row.push('#FBF3EC');
-            continue;
-          }
-
           const i = (y * info.width + x) * 4;
           const r = data[i];
           const g = data[i + 1];
