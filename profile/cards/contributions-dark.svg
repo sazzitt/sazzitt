@@ -58,7 +58,7 @@
     <rect x="44" y="26" width="12" height="12" rx="2" fill="#9B2528" />
     <text class="mono" x="68" y="37" font-size="14" font-weight="700" letter-spacing="1.4" fill="#B89D99">CONTRIBUTION GRAPH // 52 WEEKS</text>
     <rect x="1070" y="22" width="182" height="24" rx="6" fill="#2B181A" stroke="#FF5A5E" stroke-width="1" />
-       <text class="mono" x="1161" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#FF5A5E">179 TOTAL</text>
+       <text class="mono" x="1161" y="38" text-anchor="middle" font-size="11" font-weight="700" fill="#FF5A5E">186 TOTAL</text>
     <line x1="28" y1="54" x2="1252" y2="54" stroke="#3E2326" stroke-width="1" />
   
     <text class="mono" x="92" y="111" font-size="12" fill="#B89D99">Mon</text>
@@ -433,9 +433,10 @@
     <rect class="sq" x="1124" y="118" width="15" height="15" rx="3" fill="#5A1B1D" style="animation-delay:0.86s" />
     <rect class="sq" x="1124" y="137" width="15" height="15" rx="3" fill="#9B2528" style="animation-delay:0.88s" />
     <rect class="sq" x="1124" y="156" width="15" height="15" rx="3" fill="#9B2528" style="animation-delay:0.90s" />
-    <rect class="sq" x="1124" y="175" width="15" height="15" rx="3" fill="#5A1B1D" style="animation-delay:0.92s" />
-    <text class="mono fade-in" x="136" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.4s">Total: <tspan fill="#FF5A5E">179</tspan></text>
-    <text class="mono fade-in" x="420" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.5s">Current Streak: <tspan fill="#FF5A5E">7 days</tspan></text>
+    <rect class="sq" x="1124" y="175" width="15" height="15" rx="3" fill="#9B2528" style="animation-delay:0.92s" />
+    <rect class="sq" x="1124" y="194" width="15" height="15" rx="3" fill="#5A1B1D" style="animation-delay:0.94s" />
+    <text class="mono fade-in" x="136" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.4s">Total: <tspan fill="#FF5A5E">186</tspan></text>
+    <text class="mono fade-in" x="420" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.5s">Current Streak: <tspan fill="#FF5A5E">8 days</tspan></text>
     <text class="mono fade-in" x="740" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.6s">Longest Streak: <tspan fill="#FF5A5E">10 days</tspan></text>
     <text class="mono fade-in" x="1142" y="262" text-anchor="end" font-size="12" fill="#B89D99" style="animation-delay:0.7s">Live GitHub data</text>
   
