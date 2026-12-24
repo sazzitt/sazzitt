@@ -164,17 +164,17 @@
     
       <rect class="sq" x="292" y="92" width="16" height="16" rx="3" fill="#FF5A5E" style="animation-delay:0.20s" />
       <text class="sans fade-in" x="320" y="105" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.20s">TypeScript</text>
-      <text class="mono fade-in" x="584" y="105" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.20s">46%</text>
+      <text class="mono fade-in" x="584" y="105" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.20s">45.8%</text>
     
     
       <rect class="sq" x="292" y="132" width="16" height="16" rx="3" fill="#D9383C" style="animation-delay:0.30s" />
       <text class="sans fade-in" x="320" y="145" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.30s">Python</text>
-      <text class="mono fade-in" x="584" y="145" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.30s">39%</text>
+      <text class="mono fade-in" x="584" y="145" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.30s">38.8%</text>
     
     
       <rect class="sq" x="292" y="172" width="16" height="16" rx="3" fill="#9B2528" style="animation-delay:0.40s" />
       <text class="sans fade-in" x="320" y="185" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.40s">JavaScript</text>
-      <text class="mono fade-in" x="584" y="185" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.40s">8%</text>
+      <text class="mono fade-in" x="584" y="185" text-anchor="end" font-size="14" fill="#B89D99" style="animation-delay:0.40s">8.4%</text>
     
     
       <rect class="sq" x="292" y="212" width="16" height="16" rx="3" fill="#5A1B1D" style="animation-delay:0.50s" />

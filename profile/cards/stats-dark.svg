@@ -70,7 +70,7 @@
       <rect class="sq" x="84" y="144" width="32" height="14" rx="3" fill="#D9383C" style="animation-delay:0.37s" />
       <rect class="sq" x="84" y="126" width="32" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.42s" />
       <rect class="sq" x="84" y="108" width="32" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.47s" />
-      <text class="mono fade-in" x="100" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#FF5A5E" style="animation-delay:0.20s">219</text>
+      <text class="mono fade-in" x="100" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#FF5A5E" style="animation-delay:0.20s">234</text>
       <text class="mono fade-in" x="100" y="278" text-anchor="middle" font-size="13" fill="#FBF3EC" style="animation-delay:0.20s">Commits</text>
     
     
