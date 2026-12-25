@@ -433,6 +433,7 @@
     <rect class="sq" x="1124" y="118" width="15" height="15" rx="3" fill="#5A1B1D" style="animation-delay:0.86s" />
     <rect class="sq" x="1124" y="137" width="15" height="15" rx="3" fill="#9B2528" style="animation-delay:0.88s" />
     <rect class="sq" x="1124" y="156" width="15" height="15" rx="3" fill="#D9383C" style="animation-delay:0.90s" />
+    <rect class="sq" x="1124" y="175" width="15" height="15" rx="3" fill="#261517" style="animation-delay:0.92s" />
     <text class="mono fade-in" x="136" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.4s">Total: <tspan fill="#FF5A5E">245</tspan></text>
     <text class="mono fade-in" x="420" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.5s">Current Streak: <tspan fill="#FF5A5E">13 days</tspan></text>
     <text class="mono fade-in" x="740" y="262" font-size="14" font-weight="700" fill="#FBF3EC" style="animation-delay:0.6s">Longest Streak: <tspan fill="#FF5A5E">13 days</tspan></text>
