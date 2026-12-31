@@ -71,7 +71,7 @@
     
     
       <rect class="sq" x="148" y="200" width="106" height="24" rx="5" fill="#EAD7C5" style="animation-delay:0.38s" />
-      <text class="mono fade-in" x="201" y="216" text-anchor="middle" font-size="12" fill="#1E0B0C" style="animation-delay:0.38s">HTML</text>
+      <text class="mono fade-in" x="201" y="216" text-anchor="middle" font-size="12" fill="#1E0B0C" style="animation-delay:0.38s">CSS</text>
     
     
       <rect class="sq" x="264" y="200" width="106" height="24" rx="5" fill="#EAD7C5" style="animation-delay:0.46s" />
